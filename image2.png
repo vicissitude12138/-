@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400">
+  <rect width="100%" height="100%" fill="#fffaf0"/>
+  <text x="50%" y="35%" font-size="28" font-family="Arial" fill="#9c4221" text-anchor="middle">无人机多光谱监测示意</text>
+  <rect x="60" y="180" width="680" height="160" fill="#ffd8b5" stroke="#9c4221"/>
+  <circle cx="200" cy="230" r="40" fill="#c7f9cc"/>
+  <circle cx="340" cy="230" r="30" fill="#a0c4ff"/>
+  <circle cx="480" cy="230" r="20" fill="#ffadad"/>
+  <text x="400" y="320" font-size="16" font-family="Arial" fill="#7a2e2e">示意：NDVI 分布与病虫害热点识别</text>
+</svg>

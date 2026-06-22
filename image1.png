@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400">
+  <rect width="100%" height="100%" fill="#eef7ff"/>
+  <text x="50%" y="40%" font-size="28" font-family="Arial" fill="#2b6cb0" text-anchor="middle">无人机低空喷洒示意图</text>
+  <rect x="50" y="220" width="700" height="120" fill="#bfe3ff" stroke="#2b6cb0"/>
+  <circle cx="150" cy="160" r="30" fill="#ffd166"/>
+  <polygon points="250,120 310,160 250,200" fill="#06d6a0" />
+  <text x="400" y="300" font-size="16" font-family="Arial" fill="#034e7b">示意：无人机航线与喷洒覆盖范围</text>
+</svg>
